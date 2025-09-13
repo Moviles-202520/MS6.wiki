@@ -40,6 +40,9 @@ Yellow (Medium credibility): #d97706
 
 Red (Low credibility): #dc2626
 
+![Presentacion Estrategia y Objetivos de Marketing Corporativo Moderno Verde y Blanco](https://github.com/user-attachments/assets/e3cede5d-7290-44a9-8f97-bfdd53019286)
+
+
 ### 2.2 Typography:
 
 System fonts: Optimal performance and familiarity
