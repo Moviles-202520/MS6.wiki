@@ -77,6 +77,9 @@ Card-based design: Information organized in discrete containers
 
 Progressive disclosure: Details on demand to avoid cognitive overload
 
+<img width="957" height="782" alt="imagen" src="https://github.com/user-attachments/assets/842ec1bc-0900-47b5-830f-48ce7664d3ac" />
+
+
 ### 2.5 Navigation:
 
 Main flow: Login → Feed → Detail → Feed
