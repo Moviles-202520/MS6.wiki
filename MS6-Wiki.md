@@ -55,6 +55,9 @@ Font Used:
 
 Name: Morandi Pro Regular
 
+<img width="591" height="277" alt="Font" src="https://github.com/user-attachments/assets/809a3ff9-118e-4eb3-a897-b26085d09399" />
+
+
 ### 2.3 Iconography:
 
 Lucide React: Coherent and professional set
@@ -62,6 +65,9 @@ Lucide React: Coherent and professional set
 Semantic icons: Shield (security), Newspaper (logo), Eye (reveal password) CheckCircle (verified), AlertTriangle (warning), Clock (under verification), Flag (bookmark), Bell (notifications), House (home button), User (profile), Sign out (log out from account), Gear (settings), Arrow (streak), Funnel (filter), Bubble (comments), Magnifying Glass (search, Medal (level), Bookmark (saved articles), Sharing Button (share), Open in new tab (read article from the original source)
 
 Standard sizes: 16px, 20px, 24px for different contexts
+
+![Icons](https://github.com/user-attachments/assets/894d5b34-7df3-425d-8f21-bd6a83ae249b)
+
 
 ### 2.4 UI Structure:
 
