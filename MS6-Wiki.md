@@ -53,13 +53,13 @@ Consistency: Line height 1.5 across all elements
 
 Font Used:
 
-Name: System UI Font Stack
+Name: Morandi Pro Regular
 
 ### 2.3 Iconography:
 
 Lucide React: Coherent and professional set
 
-Semantic icons: Shield (security), CheckCircle (verified), AlertTriangle (warning)
+Semantic icons: Shield (security), Newspaper (logo), Eye (reveal password) CheckCircle (verified), AlertTriangle (warning), Clock (under verification), Flag (bookmark), Bell (notifications), House (home button), User (profile), Sign out (log out from account), Gear (settings), Arrow (streak), Funnel (filter)
 
 Standard sizes: 16px, 20px, 24px for different contexts
 
