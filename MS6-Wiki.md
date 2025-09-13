@@ -59,7 +59,7 @@ Name: Morandi Pro Regular
 
 Lucide React: Coherent and professional set
 
-Semantic icons: Shield (security), Newspaper (logo), Eye (reveal password) CheckCircle (verified), AlertTriangle (warning), Clock (under verification), Flag (bookmark), Bell (notifications), House (home button), User (profile), Sign out (log out from account), Gear (settings), Arrow (streak), Funnel (filter), Bubble (comments), Magnifying Glass (search)
+Semantic icons: Shield (security), Newspaper (logo), Eye (reveal password) CheckCircle (verified), AlertTriangle (warning), Clock (under verification), Flag (bookmark), Bell (notifications), House (home button), User (profile), Sign out (log out from account), Gear (settings), Arrow (streak), Funnel (filter), Bubble (comments), Magnifying Glass (search, Medal (level), Bookmark (saved articles), Sharing Button (share), Open in new tab (read article from the original source)
 
 Standard sizes: 16px, 20px, 24px for different contexts
 
