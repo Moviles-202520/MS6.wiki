@@ -87,3 +87,5 @@ Main flow: Login → Feed → Detail → Feed
 Contextual navigation: Tabs by category and advanced filters
 
 Accessibility: Full keyboard navigation
+
+### Go check our video to see how the mockup looks like! :)
