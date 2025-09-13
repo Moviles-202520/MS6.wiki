@@ -7,11 +7,7 @@ We as a software team are aware of the existent alternatives to our idea. Websit
 
 ### 2.1 Color Palette:
 
-Neutrality: Grays as the base to avoid political bias
-
-Semantic system: Green / Yellow / Red for credibility
-
-Accessibility: High contrast and dark mode support
+Grays as the base to avoid political bias also depending on the semantic system we use: Green / Yellow / Red for credibility
 
 Main Colors:
 
@@ -19,7 +15,6 @@ White: #ffffff
 
 Black / Primary: #030213
 
-Dark Gray (Dark Mode): #252525
 
 Light Gray: #fafafa
 
